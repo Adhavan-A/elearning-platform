@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevAcademy | Master Python & Java</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="global-header">
+        <div class="header-container">
+            <div class="logo" id="brand-logo" style="cursor: pointer;">💻 DevAcademy</div>
+            <nav class="nav-links">
+                <a href="#" id="nav-home" class="active">Home Tracks</a>
+                <a href="#" id="nav-workspace">Active Studio</a>
+            </nav>
+            <div class="user-profile">
+                <span class="avatar">A</span>
+                <span class="username">Developer Workspace</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-wrapper">
+        
+        <div id="home-page-view" class="home-container">
+            <header class="hero-section">
+                <h1>Choose Your <span class="highlight">Development Track</span></h1>
+                <p>Select a professional career path below to start mastering the structural syntax and algorithms required for engineering fields.</p>
+            </header>
+
+            <section class="tracks-grid">
+                <div class="track-card">
+                    <div class="track-icon">🐍</div>
+                    <h2>Python Automation & AI</h2>
+                    <p class="track-role">Profession: Backend Developer</p>
+                    <p class="track-desc">Learn absolute scripting foundations, dynamic loops, and fast prototyping logic used globally in microservices.</p>
+                    <button class="select-track-btn" data-track="python">Explore Track →</button>
+                </div>
+
+                <div class="track-card">
+                    <div class="track-icon">☕</div>
+                    <h2>Java Enterprise Systems</h2>
+                    <p class="track-role">Profession: Enterprise Software Engineer</p>
+                    <p class="track-desc">Master robust compilation patterns, static typings, and object-oriented architectures utilized by major cloud services.</p>
+                    <button class="select-track-btn" data-track="java">Explore Track →</button>
+                </div>
+            </section>
+        </div>
+
+        <div id="course-intro-view" class="intro-page-container hidden">
+            <div class="workspace-nav">
+                <button id="back-to-home-btn" class="back-link-btn">← Back to Paths</button>
+            </div>
+            <section class="intro-view">
+                <div class="intro-badge" id="path-badge">Backend Development</div>
+                <h1 id="path-title">Mastering Python Basics</h1>
+                <p class="subtitle" id="path-subtitle">Foundational concepts across modern programming landscapes.</p>
+                
+                <div class="meta-info">
+                    <span>⏱ 15 Lessons</span>
+                    <span id="path-engine">🐍 Engine Stack</span>
+                </div>
+
+                <div class="learning-objectives">
+                    <h3>Course Objectives:</h3>
+                    <ul>
+                        <li>✓ Understand variables, loops, and condition controls.</li>
+                        <li>✓ Implement clean, modular architectures.</li>
+                        <li>✓ Master debugging and structural script formatting.</li>
+                    </ul>
+                </div>
+
+                <button id="start-learning-btn" class="cta-button">Open Workspace Area →</button>
+            </section>
+        </div>
+
+        <div id="course-video-view" class="dashboard-container hidden">
+            <main class="content-area">
+                <header class="content-header">
+                    <button id="back-to-intro-btn" class="back-link-btn">← Path Overview</button>
+                    <div class="progress-container"><span>Interactive Studio</span></div>
+                </header>
+
+                <div class="code-editor-box">
+                    <div class="editor-header">
+                        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                        <span id="editor-filename" class="file-name">main.py</span>
+                    </div>
+                    <pre><code id="code-snippet-display">print("Select a lesson to begin.")</code></pre>
+                </div>
+
+                <div class="lesson-details">
+                    <h2 id="current-lesson-title">Welcome to the Workspace</h2>
+                    <p id="current-lesson-desc">Click on any lesson card from the sidebar navigation panel to instantly render documentation steps.</p>
+                </div>
+            </main>
+
+            <aside class="course-sidebar">
+                <div class="sidebar-header"><h3>Modules Matrix</h3></div>
+                <div class="modules-list" id="sidebar-dynamic-list">
+                    </div>
+            </aside>
+        </div>
+
+    </div>
+
+    <footer class="global-footer">
+        <div class="footer-container">
+            <p>&copy; 2026 DevAcademy Platform. All coding rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Guidelines</a>
+                <a href="#">Documentation Terms</a>
+                <a href="#">Support API</a>
+            </div>
+        </div>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
